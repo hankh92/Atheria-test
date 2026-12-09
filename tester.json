@@ -1,18 +1,18 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 372,
-  "notes": "Try the new update prompt and the wave download bar",
+  "build": 373,
+  "notes": "PC: rule playlist editor, and a hint when a DSD file plays as PCM. Phone: Headphone EQ kept across restarts.",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-372/atheria-studio-v2.0.0-build372-windows-amd64-portable.zip",
-      "size": 29347010,
-      "sha256": "02fca78ccfcd1b37fab061d8a12680c0b591e555bb67af725feaae13fe3efb8d"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-373/atheria-studio-v2.0-build373-windows-amd64-portable.zip",
+      "size": 31110073,
+      "sha256": "6b26f614edcd0c86f686cc3b93538d59fd0a9dfbadd3c46953782e31fe498984"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-372/atheria-studio-build372-android-arm64.apk",
-      "size": 200921042,
-      "sha256": "38ee810f954b8b923ca17c794414df9b3706058dbe95ba0a94da36acd032999d"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-373/atheria-studio-build373-android-arm64.apk",
+      "size": 200970194,
+      "sha256": "f732a1561ea0ad2910343211df3e93f2491dd4836dd01d65e1eb6616960540aa"
     }
   }
 }

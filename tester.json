@@ -1,18 +1,18 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 373,
-  "notes": "PC: rule playlist editor, and a hint when a DSD file plays as PCM. Phone: Headphone EQ kept across restarts.",
+  "build": 374,
+  "notes": "No change in the app since build 373 (build and packaging tools only). Made to check the update path.",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-373/atheria-studio-v2.0-build373-windows-amd64-portable.zip",
-      "size": 31110073,
-      "sha256": "6b26f614edcd0c86f686cc3b93538d59fd0a9dfbadd3c46953782e31fe498984"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-374/atheria-studio-v2.0-build374-windows-amd64-portable.zip",
+      "size": 31110133,
+      "sha256": "08ac193c2f530a0881d681fe87da101e5c25c1d3ba112091a194cf3c170c562b"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-373/atheria-studio-build373-android-arm64.apk",
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-374/atheria-studio-build374-android-arm64.apk",
       "size": 200970194,
-      "sha256": "f732a1561ea0ad2910343211df3e93f2491dd4836dd01d65e1eb6616960540aa"
+      "sha256": "8dd8dad86a299eead961ce5015dfc97549d2fe5c8959cb728c055505d10be0d3"
     }
   }
 }

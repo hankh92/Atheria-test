@@ -1,18 +1,18 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 374,
-  "notes": "No change in the app since build 373 (build and packaging tools only). Made to check the update path.",
+  "build": 375,
+  "notes": "Phone and PC: the Oversample staircase (the steps of the PCM tap, also for a Wi-Fi player). Apodizing filters and the impulse picture, with filter pictures on the phone. PC: a Now Playing display choice in Settings > Playing. Phone: the NOW PLAYING pill centred; no gap when a short file ends a gapless run.",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-374/atheria-studio-v2.0-build374-windows-amd64-portable.zip",
-      "size": 31110133,
-      "sha256": "08ac193c2f530a0881d681fe87da101e5c25c1d3ba112091a194cf3c170c562b"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-375/atheria-studio-v2.0-build375-windows-amd64-portable.zip",
+      "size": 31235934,
+      "sha256": "28c0b250de992f52272affc1e8dcb5b6c8ed179e479ae48323d03f500d17810d"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-374/atheria-studio-build374-android-arm64.apk",
-      "size": 200970194,
-      "sha256": "8dd8dad86a299eead961ce5015dfc97549d2fe5c8959cb728c055505d10be0d3"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-375/atheria-studio-build375-android-arm64.apk",
+      "size": 57297172,
+      "sha256": "dd4ee2d11492028d51a090a6f302f2848637d82c694e6a5eda770999a90daee6"
     }
   }
 }

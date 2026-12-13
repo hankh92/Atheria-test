@@ -1,18 +1,18 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 375,
-  "notes": "Phone and PC: the Oversample staircase (the steps of the PCM tap, also for a Wi-Fi player). Apodizing filters and the impulse picture, with filter pictures on the phone. PC: a Now Playing display choice in Settings > Playing. Phone: the NOW PLAYING pill centred; no gap when a short file ends a gapless run.",
+  "build": 376,
+  "notes": "Phone: the Sony Xperia 1 VII's headphone jack now plays at 48, 96 and 192 kHz as measured. Mac and Linux groundwork only, nothing new on Windows.",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-375/atheria-studio-v2.0-build375-windows-amd64-portable.zip",
-      "size": 31235934,
-      "sha256": "28c0b250de992f52272affc1e8dcb5b6c8ed179e479ae48323d03f500d17810d"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-376/atheria-studio-v2.0-build376-windows-amd64-portable.zip",
+      "size": 31233249,
+      "sha256": "68351fbed0e7a3bc28f9669d04823f36ce2861ba8e3f43dd2653af8b08dcf513"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-375/atheria-studio-build375-android-arm64.apk",
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-376/atheria-studio-build376-android-arm64.apk",
       "size": 57297172,
-      "sha256": "dd4ee2d11492028d51a090a6f302f2848637d82c694e6a5eda770999a90daee6"
+      "sha256": "671849211ac07e991fe85f565d8f6ce9a027831509bd22fe114352e677c58bdf"
     }
   }
 }

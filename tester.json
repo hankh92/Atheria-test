@@ -1,18 +1,18 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 376,
-  "notes": "Phone: the Sony Xperia 1 VII's headphone jack now plays at 48, 96 and 192 kHz as measured. Mac and Linux groundwork only, nothing new on Windows.",
+  "build": 378,
+  "notes": "Phone: the Xperia 1 VII has a direct-track switch, on its Output page and on its own Device support page. Everything else is as build 377 (HiBy RS8 II plays DSD natively; a Stop during a tap switch keeps the tap; a UPnP player at another address is found). Mac and Linux work is not in these builds.",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-376/atheria-studio-v2.0-build376-windows-amd64-portable.zip",
-      "size": 31233249,
-      "sha256": "68351fbed0e7a3bc28f9669d04823f36ce2861ba8e3f43dd2653af8b08dcf513"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-378/atheria-studio-v2.0-build378-windows-amd64-portable.zip",
+      "size": 31281945,
+      "sha256": "5fc3e4e78dc06a244499f109f6663e29eada6ee4ecc22a4be6d0d8986181cd55"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-376/atheria-studio-build376-android-arm64.apk",
-      "size": 57297172,
-      "sha256": "671849211ac07e991fe85f565d8f6ce9a027831509bd22fe114352e677c58bdf"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-378/atheria-studio-build378-android-arm64.apk",
+      "size": 57887548,
+      "sha256": "f87e1db48a23fe14e1571ee8a140bc11c93cdce8a711279bb460c3d0e1bbe70f"
     }
   }
 }

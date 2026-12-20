@@ -1,18 +1,18 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 378,
-  "notes": "Phone: the Xperia 1 VII has a direct-track switch, on its Output page and on its own Device support page. Everything else is as build 377 (HiBy RS8 II plays DSD natively; a Stop during a tap switch keeps the tap; a UPnP player at another address is found). Mac and Linux work is not in these builds.",
+  "build": 379,
+  "notes": "PC: playback now starts with a short soft rise, and a seek or stop fades instead of clicking. Phone: the APK is built with the direct track, and the phone says why the direct track is not in use when it is not. Mac and Linux get the same soft start; their other work (AirPlay, home-network question, Linux player) is not in the Windows or phone builds you test.",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-378/atheria-studio-v2.0-build378-windows-amd64-portable.zip",
-      "size": 31281945,
-      "sha256": "5fc3e4e78dc06a244499f109f6663e29eada6ee4ecc22a4be6d0d8986181cd55"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-379/atheria-studio-v2.0-build379-windows-amd64-portable.zip",
+      "size": 31349742,
+      "sha256": "466d8efe6d1f772448c88ddc8a6570858f797041f3aa30db74f8c3393133d81e"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-378/atheria-studio-build378-android-arm64.apk",
-      "size": 57887548,
-      "sha256": "f87e1db48a23fe14e1571ee8a140bc11c93cdce8a711279bb460c3d0e1bbe70f"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-379/atheria-studio-build379-android-arm64.apk",
+      "size": 58182460,
+      "sha256": "388c6311e8645ac939becb2f65a7077316073eb723e26cecd040d71df7f3a722"
     }
   }
 }

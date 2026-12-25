@@ -1,18 +1,23 @@
 {
   "feed": 1,
   "channel": "tester",
-  "build": 379,
-  "notes": "PC: playback now starts with a short soft rise, and a seek or stop fades instead of clicking. Phone: the APK is built with the direct track, and the phone says why the direct track is not in use when it is not. Mac and Linux get the same soft start; their other work (AirPlay, home-network question, Linux player) is not in the Windows or phone builds you test.",
+  "build": 381,
+  "notes": "New: play music from a NAS (WebDAV) on PC, phone and Mac, with FLAC, WAV, CUE sheets and DSD; save found covers back to the NAS. Picking another output while a track plays now moves the track at once. Send DSD as Auto sends DoP on every ASIO DAC. Settings shows the music sources in one card. Many fixes for Cast speakers, volume and library scanning. First Mac test build (Apple-chip Macs).",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-379/atheria-studio-v2.0-build379-windows-amd64-portable.zip",
-      "size": 31349742,
-      "sha256": "466d8efe6d1f772448c88ddc8a6570858f797041f3aa30db74f8c3393133d81e"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-381/atheria-studio-v2.0-build381-windows-amd64-portable.zip",
+      "size": 31889732,
+      "sha256": "8f1094ed2a07d9cfc4715be2749d3eada8013be3c53dfd8f657b32902afc1f1f"
     },
     "android-arm64": {
-      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-379/atheria-studio-build379-android-arm64.apk",
-      "size": 58182460,
-      "sha256": "388c6311e8645ac939becb2f65a7077316073eb723e26cecd040d71df7f3a722"
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-381/atheria-studio-build381-android-arm64.apk",
+      "size": 58674132,
+      "sha256": "99e602c3ee3b3b34c929049fa1b26b237b33051b00cf8d20755661328d31b539"
+    },
+    "macos-arm64": {
+      "url": "https://github.com/hankh92/Atheria-test/releases/download/build-381/atheria-studio-v2.0-build381-macos-arm64.zip",
+      "size": 30249586,
+      "sha256": "c38a1f965aa03c5c99a2ca3c17dba4a92fde01b25cbfc1056fb109f35a8c1dd0"
     }
   }
 }
